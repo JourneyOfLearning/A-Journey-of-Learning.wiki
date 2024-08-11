@@ -1,4 +1,4 @@
-# A solution to a common scale-up problem
+# A cost-effective solution to the API scale-up problem
 
 ![the scale up issue](https://github.com/user-attachments/assets/eae23ed3-2774-4cfa-ad84-c632d795da32)
 
